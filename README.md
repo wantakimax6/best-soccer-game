@@ -1,8 +1,8 @@
-# SENJA LEAGUE
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/wantakimax6/best-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/wantakimax6/best-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Best%20Soccer%20Game-FF2E63?style=for-the-badge)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![License: MIT](https://img.shields.io/badge/License-MIT-FF7A1A?style=for-the-badge)](./LICENSE)
-[![Offline HTML5](https://img.shields.io/badge/Offline-Zero%20Network%20Requests-19C2FF?style=for-the-badge)](#running-locally)
+# SENJA LEAGUE
 
 **SENJA LEAGUE — 5v5 street football under the Jakarta dusk: passes build Flow, full Flow unlocks The Zone, a slowed-time super strike.**
 
